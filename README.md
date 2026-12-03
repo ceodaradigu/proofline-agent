@@ -10,10 +10,7 @@ an explicit human-approval gate.
 
 ## Need this evidence gate on your workflow?
 
-- [Start with a **$59 fixed-scope evidence diagnosis**](https://buy.stripe.com/bJe6oJ8PQ3lKgULaCrefC02?utm_source=github&utm_medium=readme&utm_campaign=proofline_services&client_reference_id=proofline_readme_59) to identify missing, stale, or contradictory proof.
-- [Book the **$249 48-hour verification sprint**](https://buy.stripe.com/00wcN75DE5tSfQH7qfefC00?utm_source=github&utm_medium=readme&utm_campaign=proofline_services&client_reference_id=proofline_readme_249) for a working evidence gate and proof-packet workflow.
-
-Both are one-time services with no subscription or automatic renewal.
+[Request a Proofline quote](https://www.daradigu.com/proofline) for a focused evidence audit or an implementation sprint. We agree on the scope and price in writing before payment.
 
 ## Arm Create 2026: Cloud AI optimization
 
